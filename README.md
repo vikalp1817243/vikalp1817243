@@ -91,8 +91,8 @@ I regularly document my learning, lab walkthroughs, and technical notes on my Gi
 ## 📌 Current Status
 
 - 🎓 B.Tech Computer Science Student
-- 🔐 Learning Backend Development & Cybersecurity
-- 🧠 Solving CTF Challenges on TryHackMe & Hack The Box
+- 🔐 Learning Cybersecurity
+- 🧠 Solving Challenges on TryHackMe & Hack The Box
 - 🐳 Building a Docker + Wazuh Security Homelab
 - 💻 Practicing Java DSA
 - 🤝 Open to Open Source & Security Projects
@@ -167,26 +167,6 @@ I document my learning journey, CTF writeups, cybersecurity notes, backend conce
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=vikalp1817243&theme=github-dark&hide_border=true"/>
 
 </div>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/yadavvikalppratap/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/vikalp1817243">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="https://0xv1k4lp9.gitbook.io/0xv1k4l9">
-<img src="https://img.shields.io/badge/GitBook-000000?style=for-the-badge&logo=gitbook&logoColor=white">
-</a>
-
-</p>
 
 ---
 
